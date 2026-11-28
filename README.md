@@ -144,3 +144,11 @@ at your option.
 Open an issue for bug reports or feature requests.
 ## License
 ![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg) © YakovuFain
+
+
+## Data Safety Warning
+Always back up your data before upgrading.
+Custom low-level operations carry corruption risk.
+Test all migrations in staging first.
+## License
+[![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://apache.org/licenses/LICENSE-2.0)
